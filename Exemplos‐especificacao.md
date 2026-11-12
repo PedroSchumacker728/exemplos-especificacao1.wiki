@@ -1,1 +1,1 @@
-oi
+[Segue o PDF](https://github.com/PedroSchumacker728/exemplos-especificacao1/blob/f9f522409921d3a35f47a8ac85864326613097a6/exemplo_especificacao_requisitos.pdf)
